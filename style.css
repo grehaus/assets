@@ -14,6 +14,10 @@
   --sans:"DM Sans",Arial,sans-serif; --serif:"Playfair Display",Georgia,serif;
   --max:1500px; --content:1240px; --gutter:clamp(18px,3.6vw,58px);
   --shadow:0 14px 38px rgba(0,0,0,.28);
+  --diff-easy: #37d6a0;
+  --diff-medium: #e9ad42;
+  --diff-hard: #e56d65;
+  --diff-insane: #b58be8;
 }
 *{box-sizing:border-box}
 html{min-width:320px;scroll-behavior:smooth;scrollbar-color:var(--line-strong) var(--bg)}
